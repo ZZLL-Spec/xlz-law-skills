@@ -107,6 +107,11 @@ svg {
   display: block;
 }
 
+img {
+  display: block;
+  max-width: 100%;
+}
+
 .reading-progress {
   position: fixed;
   top: 0;
@@ -1405,7 +1410,7 @@ svg {
 
 @media (max-width: 1120px) {
   .section-shell {
-    width: min(100% - 56px, 1100px);
+    width: min(calc(100% - 56px), 1100px);
   }
 
   .hero {
@@ -1467,7 +1472,7 @@ svg {
   }
 
   .section-shell {
-    width: min(100% - 40px, 760px);
+    width: min(calc(100% - 40px), 760px);
   }
 
   .hero {
