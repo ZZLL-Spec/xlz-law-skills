@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="XLZ 法律智能技能图鉴：把案例检索、法律解释、研究写作、文档处理与校对交付组织成一套清晰的方法。"
+    />
+    <meta name="theme-color" content="#f2ede2" />
+    <title>XLZ · 法律智能技能图鉴</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23191a17'/%3E%3Cpath d='M17 17h7l8 26 8-26h7L36 49h-8L17 17Z' fill='%23f1eadb'/%3E%3Ccircle cx='47' cy='17' r='5' fill='%23b44931'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true">
+      <span id="readingProgress"></span>
+    </div>
+
+    <div class="paper-grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">XLZ</span>
+        <span class="brand-sub">LEGAL ATLAS</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#skills">技能矩阵</a>
+        <a href="#workflow">工作流</a>
+        <a href="#about">关于</a>
+      </nav>
+
+      <div class="header-tools">
+        <span class="library-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          本地技能库
+        </span>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="切换夜读模式"
+          title="切换夜读模式"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 3a8.8 8.8 0 1 0 9 9 7.2 7.2 0 0 1-9-9Z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <div class="eyebrow reveal">
+            <span class="eyebrow-line"></span>
+            <span>法律研究方法库 · 2026</span>
+          </div>
+
+          <h1 class="reveal">
+            <span>把法律工作，</span>
+            <em>整理成方法。</em>
+          </h1>
+
+          <p class="hero-lead reveal">
+            从一句模糊的问题，到一份有依据、有推理、可交付的成果。
+            <strong>XLZ</strong> 将 19 项法律技能串成一条可复用的工作链。
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="button button-primary" href="#skills">
+              浏览技能矩阵
+              <span aria-hidden="true">↘</span>
+            </a>
+            <a class="text-link" href="#workflow">
+              查看完整工作流
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <dl class="hero-stats reveal">
+            <div>
+              <dt id="heroSkillCount">19</dt>
+              <dd>项法律技能</dd>
+            </div>
+            <div>
+              <dt>05</dt>
+              <dd>类能力分区</dd>
+            </div>
+            <div>
+              <dt>01</dt>
+              <dd>条证据链</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="dossier reveal" aria-label="技能库索引">
+          <div class="dossier-topline">
+            <span>CASE FILE / LAW</span>
+            <span>NO. 001</span>
+          </div>
+
+          <div class="seal-wrap" aria-hidden="true">
+            <div class="seal">
+              <span class="seal-small">XLZ</span>
+              <span class="seal-large">法</span>
+              <span class="seal-small">志</span>
+            </div>
+            <svg class="seal-orbit" viewBox="0 0 200 200">
+              <defs>
+                <path
+                  id="orbitPath"
+                  d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"
+                />
+              </defs>
+              <text>
+                <textPath href="#orbitPath">
+                  LEGAL RESEARCH · EVIDENCE FIRST · CLEAR THINKING ·
+                </textPath>
+              </text>
+            </svg>
+          </div>
+
+          <div class="dossier-index">
+            <div>
+              <span>01</span>
+              <p>检索与证据</p>
+              <small>07 MODULES</small>
+            </div>
+            <div>
+              <span>02</span>
+              <p>理解与解释</p>
+              <small>03 MODULES</small>
+            </div>
+            <div>
+              <span>03</span>
+              <p>阅读与提炼</p>
+              <small>03 MODULES</small>
+            </div>
+            <div>
+              <span>04</span>
+              <p>写作与交付</p>
+              <small>05 MODULES</small>
+            </div>
+            <div>
+              <span>05</span>
+              <p>学习与成长</p>
+              <small>01 MODULE</small>
+            </div>
+          </div>
+
+          <div class="dossier-stamp">
+            <span>OFFLINE READY</span>
+            <span>LOCAL SOURCE</span>
+          </div>
+        </aside>
+      </section>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>CASE RETRIEVAL</span><i>◆</i>
+          <span>LEGAL INTERPRETATION</span><i>◆</i>
+          <span>EVIDENCE CHAIN</span><i>◆</i>
+          <span>RESEARCH MEMO</span><i>◆</i>
+          <span>DOCUMENT REVIEW</span><i>◆</i>
+          <span>CASE RETRIEVAL</span><i>◆</i>
+          <span>LEGAL INTERPRETATION</span><i>◆</i>
+          <span>EVIDENCE CHAIN</span><i>◆</i>
+          <span>RESEARCH MEMO</span><i>◆</i>
+          <span>DOCUMENT REVIEW</span><i>◆</i>
+        </div>
+      </div>
+
+      <section class="skills-section section-shell" id="skills">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">01 / SKILL INDEX</span>
+            <h2>法律能力，不止一种打开方式。</h2>
+          </div>
+          <p>
+            按任务检索技能。每一个条目都对应本地真实配置，点击卡片可查看输入、输出与适用场景。
+          </p>
+        </div>
+
+        <div class="skill-controls">
+          <label class="search-box" for="skillSearch">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle
+                cx="10.8"
+                cy="10.8"
+                r="6.8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              />
+              <path
+                d="m16 16 4.4 4.4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+              />
+            </svg>
+            <input
+              id="skillSearch"
+              type="search"
+              autocomplete="off"
+              placeholder="搜索：案例、引证、摘要、排版…"
+            />
+            <kbd>/</kbd>
+          </label>
+
+          <div class="filter-row" id="categoryFilters" aria-label="按类别筛选"></div>
+        </div>
+
+        <div class="results-meta">
+          <span id="resultCount">显示全部 19 项技能</span>
+          <button type="button" id="clearFilters" hidden>清除筛选 ×</button>
+        </div>
+
+        <div class="skill-grid" id="skillGrid" aria-live="polite"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <span>∅</span>
+          <h3>没有找到相关技能</h3>
+          <p>试试“案例”“写作”“法宝”或“校对”。</p>
+        </div>
+      </section>
+
+      <section class="workflow-section" id="workflow">
+        <div class="section-shell">
+          <div class="section-heading workflow-heading">
+            <div>
+              <span class="section-kicker">02 / RESEARCH FLOW</span>
+              <h2>从一个问题，到一份可验证的结论。</h2>
+            </div>
+            <p>
+              不把模型当作答案机器，而是让每项技能各守一段边界：先锁定问题，再寻找依据，随后推理，最后交付。
+            </p>
+          </div>
+
+          <div class="workflow-grid">
+            <article class="workflow-step">
+              <div class="step-number">01</div>
+              <div class="step-rule"></div>
+              <span class="step-label">FRAME</span>
+              <h3>界定问题</h3>
+              <p>明确事实、争议、时间范围和期望成果，把模糊需求变成可检索的问题。</p>
+              <ul>
+                <li>法律概念理解</li>
+                <li>体系解释</li>
+              </ul>
+            </article>
+
+            <article class="workflow-step">
+              <div class="step-number">02</div>
+              <div class="step-rule"></div>
+              <span class="step-label">DISCOVER</span>
+              <h3>寻找依据</h3>
+              <p>连接法规、案例、文献与开放数据，保留来源，区分检索结果与已经核验的事实。</p>
+              <ul>
+                <li>法宝 MCP 检索</li>
+                <li>案例检索 / 精准引证</li>
+              </ul>
+            </article>
+
+            <article class="workflow-step">
+              <div class="step-number">03</div>
+              <div class="step-rule"></div>
+              <span class="step-label">REASON</span>
+              <h3>建立推理</h3>
+              <p>从规范到事实，从个案到规则，检查文义、位置关系与裁判立场的连贯性。</p>
+              <ul>
+                <li>归纳推理</li>
+                <li>研究备忘</li>
+              </ul>
+            </article>
+
+            <article class="workflow-step">
+              <div class="step-number">04</div>
+              <div class="step-rule"></div>
+              <span class="step-label">DELIVER</span>
+              <h3>完成交付</h3>
+              <p>把结论变成论文、备忘、摘要或可追溯文档，再统一格式、脚注与校对。</p>
+              <ul>
+                <li>期刊风格 / 作业格式</li>
+                <li>超链增强 / 内部校对</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="workflow-note">
+            <span>证据优先</span>
+            <p>
+              任何具体法条、案号、裁判要点与引文，都应以当次检索和工具返回结果为准。
+            </p>
+            <span>EVIDENCE FIRST</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="principles section-shell" id="about">
+        <div class="principle-title">
+          <span class="section-kicker">03 / OPERATING PRINCIPLES</span>
+          <h2>让工具服从判断，<br />让输出经得起回看。</h2>
+        </div>
+
+        <div class="principle-list">
+          <article>
+            <span>01</span>
+            <div>
+              <h3>来源可核验</h3>
+              <p>不凭记忆补造法条、案号或文献；检索结果、推断和事实各归其位。</p>
+            </div>
+          </article>
+          <article>
+            <span>02</span>
+            <div>
+              <h3>结构可复用</h3>
+              <p>把一次性任务沉淀为输入、处理、输出清楚的稳定流程。</p>
+            </div>
+          </article>
+          <article>
+            <span>03</span>
+            <div>
+              <h3>交付可检查</h3>
+              <p>格式、脚注、交叉引用与一致性都要经过最后一道校对。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing section-shell">
+        <div class="closing-mark" aria-hidden="true">X</div>
+        <p class="closing-quote">
+          “法律研究的价值，<br />
+          不只在答案，更在抵达答案的路径。”
+        </p>
+        <div class="closing-meta">
+          <span>XLZ LEGAL ATLAS</span>
+          <span>19 SKILLS · 5 DOMAINS · 1 EVIDENCE CHAIN</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>XLZ / 法研台</strong>
+        <span>把复杂的问题，整理成可以继续工作的形状。</span>
+      </div>
+      <div class="footer-links">
+        <a href="#skills">技能矩阵</a>
+        <a href="#workflow">工作流</a>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+      <span id="year"></span>
+    </footer>
+
+    <dialog class="skill-dialog" id="skillDialog">
+      <button
+        class="dialog-close"
+        id="dialogClose"
+        type="button"
+        aria-label="关闭技能详情"
+      >
+        ×
+      </button>
+      <div id="dialogContent"></div>
+    </dialog>
+
+    <noscript>
+      <div class="noscript-note">请启用 JavaScript 以使用技能搜索与筛选。</div>
+    </noscript>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
